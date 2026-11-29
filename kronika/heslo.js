@@ -1,3 +1,4 @@
+if(location.hostname==='vocho4.github.io'){location.replace('https://kolarik.online'+location.pathname+location.search+location.hash);}
 /* Jedno heslo pro celou kroniku: <script src="heslo.js"></script> v <head>. Po zadání platí do zavření prohlížeče.
    Na úvodní stránce je vidět přebal; heslo se chce až po kliknutí na něj (window.kronikaZeptejSe). */
 (function () {
